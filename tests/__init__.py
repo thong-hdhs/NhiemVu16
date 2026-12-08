@@ -1,0 +1,1 @@
+"""Tests for the football news roundup bot."""
